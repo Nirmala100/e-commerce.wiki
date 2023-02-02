@@ -12,7 +12,7 @@ Product table fields: product
 
 table name: Category
 1. Long id
-2. String categoryId(UUID)
+2. String categoryDescription
 3. String categoryName
 
 Naming convention for database table and fields ?
