@@ -8,8 +8,8 @@ Product table fields:
 5. boolean is_active
 6. date/timestamp created_at
 
-Naming convention for database table and fields 
-Naming convention for entity
+Naming convention for database table and fields ?
+Naming convention for entity ?
 
 Actions:
 Add product,
