@@ -27,4 +27,4 @@ table name: user_login
 table name: user_roles
 1. Long id
 2. String roleName
-3.
+3. String description
