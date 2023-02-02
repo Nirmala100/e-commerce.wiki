@@ -8,7 +8,7 @@ Database: mysql
 - use microservices
 - use exception handling
 - use unit testing and integration testing
-- use jwt authentication using spring security
+- use jwt authentication: spring security
 - roles : admin, customer
 - use unique UUID or auto generated id for each table?
 - use git with branches
