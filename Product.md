@@ -1,6 +1,6 @@
 Product / Catolog
 
-Product table fields:
+Product table fields: product
 1. Long id
 2. String product_id(UUID)
 3. String product_name
@@ -8,6 +8,12 @@ Product table fields:
 5. boolean is_active
 6. date/timestamp created_at
 7. Long cat_id
+
+
+table name: Category
+1. Long id
+2. String categoryId(UUID)
+3. String categoryName
 
 Naming convention for database table and fields ?
 Naming convention for entity ?
