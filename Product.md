@@ -7,6 +7,7 @@ Product table fields:
 4. double product_price
 5. boolean is_active
 6. date/timestamp created_at
+7. Long cat_id
 
 Naming convention for database table and fields ?
 Naming convention for entity ?
