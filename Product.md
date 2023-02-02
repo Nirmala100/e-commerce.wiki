@@ -12,8 +12,8 @@ Naming convention for database table and fields
 Naming convention for entity
 
 Actions:
-Add product
-Get single product
-List all products
-Update single product
+Add product,
+Get single product,
+List all products,
+Update single product,
 Delete single product
