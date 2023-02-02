@@ -8,9 +8,9 @@ Database: mysql
 - use microservices
 - use exception handling
 - use unit testing and integration testing
-- use jwt authentication
+- use jwt authentication using spring security
 - roles : admin, customer
 - use unique UUID or auto generated id for each table?
 - use git with branches
 
-- frontend? will focus on backend first. Building api enpoints
+- frontend? will focus on backend first. Building api endpoints
