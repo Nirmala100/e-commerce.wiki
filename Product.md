@@ -1,6 +1,6 @@
-Product / Catolog
+# Product / Catolog
 
-Product table fields: product
+# Product table fields: product
 1. Long id
 2. String product_id(UUID)
 3. String product_name
@@ -10,7 +10,7 @@ Product table fields: product
 7. Long cat_id
 
 
-table name: Category
+# table name: Category
 1. Long id
 2. String categoryDescription
 3. String categoryName
