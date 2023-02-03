@@ -10,7 +10,7 @@
 7. Long cat_id
 
 
-# table name: Category
+# Category table fields: category
 1. Long id
 2. String categoryDescription
 3. String categoryName
