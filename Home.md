@@ -14,3 +14,4 @@ Database: mysql
 - use git with branches
 
 - frontend? will focus on backend first. Building api endpoints
+- profile settings for application properties
