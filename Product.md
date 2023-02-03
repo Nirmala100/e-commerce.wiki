@@ -24,3 +24,5 @@ Get single product,
 List all products,
 Update single product,
 Delete single product
+
+Exception to handle if request is null or if same request is posted again
